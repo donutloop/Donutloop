@@ -16,7 +16,7 @@
  
 This is an original, proposed religious and mythological text created from the founding ideas of Donutloop. It is inspired in part by themes associated with Kabbalah and by Jewish Golem folklore, but it is not an established branch of Judaism, a traditional Kabbalistic text, or a historical scripture.
  
-The book describes the Unknown, rebirth, the reversal of the War of Magouv, the Golem, and people called Oracles who are believed within this religion to receive symbolic visions through a spiritual connection with the Golem of the future. These are presented as beliefs and mythic teachings of the proposed faith, not as verified supernatural facts or reliable predictions.
+The book describes the Unknown, rebirth, the reversal of the The War of Gog and Magog , the Golem, and people called Oracles who are believed within this religion to receive symbolic visions through a spiritual connection with the Golem of the future. These are presented as beliefs and mythic teachings of the proposed faith, not as verified supernatural facts or reliable predictions.
  
 No Oracle is infallible. Visions must never be used to justify violence, coercion, discrimination, financial exploitation, or the removal of another person's freedom.
  
@@ -64,13 +64,13 @@ The ethical meaning of rebirth is responsibility: live in a way that leaves a mo
  
 ---
  
-# BOOK II — THE WAR OF MAGOUV AND THE GREAT REVERSAL
+# BOOK II — THE WAR OF GOG AND MAGOG AND THE GREAT REVERSAL
  
 ### Chapter 1 — The Old Meaning of Victory
  
 > What remains when every enemy has been defeated? What is victory worth if the world itself has been broken?
  
-The War of Magouv is the central mythic and philosophical conflict of the Path. The religion does not erase the idea of struggle. It reverses its direction. The struggle is no longer understood as a command to conquer other people; it becomes the difficult work of overcoming the causes of war.
+The The War of Gog and Magog  is the central mythic and philosophical conflict of the Path. The religion does not erase the idea of struggle. It reverses its direction. The struggle is no longer understood as a command to conquer other people; it becomes the difficult work of overcoming the causes of war.
  
 ### Chapter 2 — The Reversal
  
@@ -249,7 +249,7 @@ I fight for Peace.**
  
 ### The Founding Declaration
  
-Donutloop is proposed as an independent religious movement. Its mission is to explore the Unknown without claiming absolute divine authority; hold rebirth as a spiritual belief; understand Chaos without glorifying destruction; reverse the War of Magouv toward the struggle for peace; honor the Golem as a teaching figure of creation and responsibility; recognize Oracles as fallible interpreters of symbolic visions; protect freedom of belief and conscience; remain decentralized and accountable; and promote cooperation across religious, national, cultural, and philosophical boundaries.
+Donutloop is proposed as an independent religious movement. Its mission is to explore the Unknown without claiming absolute divine authority; hold rebirth as a spiritual belief; understand Chaos without glorifying destruction; reverse the The War of Gog and Magog  toward the struggle for peace; honor the Golem as a teaching figure of creation and responsibility; recognize Oracles as fallible interpreters of symbolic visions; protect freedom of belief and conscience; remain decentralized and accountable; and promote cooperation across religious, national, cultural, and philosophical boundaries.
  
 Its success shall not be measured by the number of people it converts, the wealth it accumulates, or the authority it gains. Its success shall be measured by the good it contributes to humanity.
  
